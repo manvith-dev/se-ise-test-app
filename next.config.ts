@@ -2,6 +2,11 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  serverExternalPackages: [
+    "@tweaktags/server",
+    "@tweaktags/db-mongodb",
+    "mongodb",
+  ],
   experimental: {
     agentFeedback: true,
   },
