@@ -12,16 +12,18 @@
     "node": "22.x"
   },
   "dependencies": {
-    "@tweaktags/auth-jwt": "file:./packages/tweaktags-auth-jwt-1.5.0.tgz",
-    "@tweaktags/cli": "file:./packages/tweaktags-cli-1.5.0.tgz",
-    "@tweaktags/core": "file:./packages/tweaktags-core-1.5.0.tgz",
-    "@tweaktags/db-mongodb": "file:./packages/tweaktags-db-mongodb-1.5.0.tgz",
-    "@tweaktags/next": "file:./packages/tweaktags-next-1.5.0.tgz",
-    "@tweaktags/react": "file:./packages/tweaktags-react-1.5.0.tgz",
-    "@tweaktags/server": "file:./packages/tweaktags-server-1.5.0.tgz",
+    "@tweaktags/auth-jwt": "file:./packages/tweaktags-auth-jwt-1.5.0-repaired22.tgz",
+    "@tweaktags/cli": "file:./packages/tweaktags-cli-1.5.0-repaired22.tgz",
+    "@tweaktags/core": "file:./packages/tweaktags-core-1.5.0-repaired22.tgz",
+    "@tweaktags/db-mongodb": "file:./packages/tweaktags-db-mongodb-1.5.0-repaired22.tgz",
+    "@tweaktags/next": "file:./packages/tweaktags-next-1.5.0-repaired22.tgz",
+    "@tweaktags/react": "file:./packages/tweaktags-react-1.5.0-repaired22.tgz",
+    "@tweaktags/server": "file:./packages/tweaktags-server-1.5.0-repaired22.tgz",
     "next": "16.4.6",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "@tweaktags/browser": "file:./packages/tweaktags-browser-1.5.0-repaired22.tgz",
+    "@tweaktags/db-postgres": "file:./packages/tweaktags-db-postgres-1.5.0-repaired22.tgz"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -40,6 +42,8 @@
     "@tweaktags/db-mongodb": "$@tweaktags/db-mongodb",
     "@tweaktags/next": "$@tweaktags/next",
     "@tweaktags/react": "$@tweaktags/react",
-    "@tweaktags/server": "$@tweaktags/server"
+    "@tweaktags/server": "$@tweaktags/server",
+    "@tweaktags/browser": "$@tweaktags/browser",
+    "@tweaktags/db-postgres": "$@tweaktags/db-postgres"
   }
 }
