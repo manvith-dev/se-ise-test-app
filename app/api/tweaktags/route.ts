@@ -1,9 +1,12 @@
+import * as mongoAdapter from "@tweaktags/db-mongodb";
 import {
   createTweakTagsRouteHandler,
   type TweakTagsRouteHandlers,
 } from "@tweaktags/next/server";
 
 import config from "../../../tweaktags.config";
+
+console.log("MongoDB adapter exports:", Object.keys(mongoAdapter));
 
 let handler: TweakTagsRouteHandlers | undefined;
 
