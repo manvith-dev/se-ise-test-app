@@ -156,7 +156,7 @@ export default function Home() {
             data-tweaktags-features-description
             className="max-w-xs text-sm leading-relaxed text-neutral-500"
           >
-            Everything you need to manage your content. Nothing you don't.
+            Everything you need to manage your content. Nothing you don&apos;t..
           </p>
         </div>
 

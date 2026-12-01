@@ -2,7 +2,7 @@ import * as mongoAdapter from "@tweaktags/db-mongodb";
 import {
   createTweakTagsRouteHandler,
   type TweakTagsRouteHandlers,
-} from "@tweaktags/next/server";
+} from "@tweaktags/next";
 
 import config from "../../../tweaktags.config";
 
@@ -20,7 +20,7 @@ export async function POST(request: Request): Promise<Response> {
         error: "configuration_error",
         message: "Check the server configuration.",
       },
-      { status: 503 }
+      { status: 503 },
     );
   }
 
